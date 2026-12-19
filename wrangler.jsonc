@@ -23,7 +23,7 @@
   "version_metadata": { "binding": "CF_VERSION_METADATA" },
   // Cutover, in order (see README "Deploying (Cloudflare Workers)"): apply + provision accurova_live_event in
   // thebooleanjulian-db, copy the SQLite data and thumbnails, set the two secrets, then uncomment both blocks and deploy.
-  // "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "<accurova-live-event-db id from provision.mjs>" }],
-  // "routes": [{ "pattern": "live-event.accurova.com", "custom_domain": true }],
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "d263a5516b17412c9ad548a0b665e72d" }],
+  "routes": [{ "pattern": "live-event.accurova.com", "custom_domain": true }],
   "observability": { "enabled": true }
 }
