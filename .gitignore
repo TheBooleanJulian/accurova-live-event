@@ -9,3 +9,5 @@ venv/
 .DS_Store
 node_modules/
 .wrangler/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
