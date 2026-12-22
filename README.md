@@ -40,6 +40,12 @@ Attendees scan a QR code at a live corporate event and land on a mobile-first pa
 
 ## Screenshots
 
+App screens, shown with demo events:
+
+![Public event page on a phone with a live badge and a form to be told when photos are ready](docs/screenshots/event-page.png)
+
+![Admin page with the create event form and the event list](docs/screenshots/admin.png)
+
 ![Accurova Live Event card](assets/accurova-live-event-card.png)
 
 ![Accurova Live Event wordmark](assets/accurova-live-event.png)
